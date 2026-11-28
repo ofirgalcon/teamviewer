@@ -1,4 +1,3 @@
-icon: mr-teamviewer-icon
 icon_mask: /local/teamviewer_logo_sq.svg
 client_tabs:
     teamviewer-tab:

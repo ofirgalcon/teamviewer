@@ -5,16 +5,6 @@ if (!is_string($teamviewer_link) || !preg_match('#^[A-Za-z][A-Za-z0-9+.-]*://#',
     $teamviewer_link = 'teamviewer10://control?device=';
 }
 ?>
-<div id="lister" style="font-size: large; float: right;">
-    <a href="/show/listing/teamviewer/teamviewer" title="List">
-        <i class="btn btn-default tab-btn fa fa-list-alt"></i>
-    </a>
-</div>
-<div id="report_btn" style="font-size: large; float: right;">
-    <a href="/show/report/teamviewer/teamviewer" title="Report">
-        <i class="btn btn-default tab-btn fa fa-bar-chart-o"></i>
-    </a>
-</div>
 <h2><?= module_icon_html('mr-teamviewer-icon', '/local/teamviewer_logo_sq.svg') ?> <span data-i18n="teamviewer.teamviewer"></span></h2>
 
 <div id="teamviewer-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
