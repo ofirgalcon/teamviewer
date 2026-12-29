@@ -133,7 +133,7 @@ class Teamviewer_controller extends Module_controller
         $sql = "SELECT version AS label, COUNT(1) AS count
                 FROM teamviewer
                 LEFT JOIN reportdata USING (serial_number)
-                WHERE ".get_machine_group_filter('')."
+                ".get_machine_group_filter()."
                 AND teamviewer.clientid IS NOT NULL
                 AND teamviewer.clientid != ''
                 AND teamviewer.version IS NOT NULL
@@ -215,7 +215,7 @@ class Teamviewer_controller extends Module_controller
         $sql = "SELECT ".$selectSql."
                 FROM teamviewer
                 LEFT JOIN reportdata USING (serial_number)
-                WHERE ".get_machine_group_filter('')."
+                ".get_machine_group_filter()."
                 AND teamviewer.clientid IS NOT NULL
                 AND teamviewer.clientid != ''";
 
